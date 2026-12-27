@@ -1,7 +1,8 @@
 
-<h1 align="center">Hi 👋, I'm Chintala Teja Manikanta</h1>
+<h1 align="center">Chintala Teja Manikanta</h1>
 
-<p align="center"><b>M.Tech CSE Student | Project Trainee at Bosch | AI / ML × Computer Networks</b></p>
+<p align="center"><b>Software Engineer · AI / ML · Computer Networks</b><br>
+  Project Trainee at Bosch Software Technologies · M.Tech CSE, Amrita Vishwa Vidyapeetham</p>
 
 <p align="center">
   <a href="https://my-corner-of-the-world.lovable.app"><img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge" alt="Portfolio"></a>
@@ -11,11 +12,11 @@
 
 ---
 
-## 🚀 About Me
+## About
 
 I'm pursuing an M.Tech in Computer Science Engineering and working as a Project Trainee at Bosch Software Technologies. My interests are Machine Learning, Deep Learning, LLMs and AI agents, computer networks and AI-driven security.
 
-## 💼 Work Experience
+## Experience
 
 ### Project Trainee, Bosch Software Technologies
 *July 2026 – Ongoing*
@@ -28,28 +29,48 @@ I'm pursuing an M.Tech in Computer Science Engineering and working as a Project 
 - Analyzing AI Agent workflows, focusing on task orchestration, tool interactions, MCP-based communication, and execution processes
 - Gaining hands-on experience with Git, GitHub, Gerrit, and Linux for version control, repository management, command-line operations, and source code collaboration
 
-## 🎓 Education
+## Education
 
 | Degree | Institution | Duration |
 |---|---|---|
 | M.Tech, Computer Science Engineering | Amrita Vishwa Vidyapeetham University | Sep 2025 – May 2027 |
 | B.Tech, Computer Science Engineering | Sanketika Vidya Parishad Engineering College | Sep 2021 – May 2025 |
 
-## 🛠️ Technical Skills
+## Technical Skills
 
-- **Programming:** Python, C, C++, SQL, Git, GitHub
-- **AI & LLM Technologies:** Large Language Models (LLMs), AI Agents and Evals, RAG, Model Context Protocol (MCP), APIs, Containers, Docker, Cloud
-- **Machine Learning:** Supervised Learning, Unsupervised Learning
-- **Deep Learning:** Neural Networks, CNN, RNN, Transformers
-- **Frameworks & Libraries:** TensorFlow, Scikit-learn, NumPy, Pandas, Robot Framework
-- **Testing & Automation:** Unit Testing, Test Suite Development, Test Automation, Robot Framework
-- **Core Concepts:** Data Structures, Algorithms, OOP, DBMS, Operating Systems, Computer Networks, AI Agent Workflows, Task Orchestration
-- **Tools & Platforms:** Linux, MongoDB, Supabase, Google Cloud Platform, VS Code, Google Colab, Kaggle
-- **Web Technologies:** HTML, CSS, Bootstrap
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-222222?style=flat-square&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## 🔭 Projects
+| Area | Skills |
+|---|---|
+| **Programming** | Python, C, C++, SQL, Git, GitHub |
+| **AI & LLM Technologies** | Large Language Models (LLMs), AI Agents and Evals, RAG, Model Context Protocol (MCP), APIs, Containers, Docker, Cloud |
+| **Machine Learning** | Supervised Learning, Unsupervised Learning |
+| **Deep Learning** | Neural Networks, CNN, RNN, Transformers |
+| **Frameworks & Libraries** | TensorFlow, Scikit-learn, NumPy, Pandas, Robot Framework |
+| **Testing & Automation** | Unit Testing, Test Suite Development, Test Automation, Robot Framework |
+| **Core Concepts** | Data Structures, Algorithms, OOP, DBMS, Operating Systems, Computer Networks, AI Agent Workflows, Task Orchestration |
+| **Tools & Platforms** | Linux, MongoDB, Supabase, Google Cloud Platform, VS Code, Google Colab, Kaggle |
+| **Web Technologies** | HTML, CSS, Bootstrap |
 
-### 🛸 AeroShield AI: Airport Drone Threat Detection System
+## Featured Projects
+
+| Project | What it does | Core tech |
+|---|---|---|
+| **AeroShield AI** | Airport drone detection and threat assessment | PyTorch, YOLOv8, ResNet-50, Flask |
+| **Network Threat Identification** | Detects and classifies suspicious network traffic | Python, ML, Deep Learning, RL |
+| **Smart Medical Chatbot** | Recognizes symptoms and prioritizes health queries | Python, NLP, Trie, Priority Queue |
+| **WorkEase** | Location-based job matching for daily-wage workers | Python, JavaScript, Supabase |
+
+<details>
+<summary><b>AeroShield AI: Airport Drone Threat Detection System</b></summary>
+<br>
+
 *Dec 2026*
 
 **Tools:** Python, PyTorch, YOLOv8, ResNet-50, Isolation Forest, OpenCV, Flask, Socket.IO, HTML, CSS, JavaScript
@@ -60,7 +81,12 @@ I'm pursuing an M.Tech in Computer Science Engineering and working as a Project 
 - Designed a multi-sensor analysis pipeline integrating RGB, thermal, radar, RF, and ADS-B inputs with airport geofencing for Low, Medium, and High threat assessment
 - Developed a real-time monitoring dashboard using Flask and Socket.IO, featuring radar visualization, detection monitoring, threat alerts, and analytics
 
-### 🛡️ AI-Based Network Threat Identification
+</details>
+
+<details>
+<summary><b>AI-Based Network Threat Identification</b></summary>
+<br>
+
 *Jan 2026*
 
 **Tools:** Python, Machine Learning, Deep Learning, Reinforcement Learning, Network Security
@@ -74,7 +100,12 @@ I'm pursuing an M.Tech in Computer Science Engineering and working as a Project 
 - Designed a threat classification workflow to distinguish normal network activities from potentially malicious traffic
 - Evaluated model performance using classification metrics to assess threat detection effectiveness
 
-### 🤖 Smart Medical Chatbots using Trie-Based NLP
+</details>
+
+<details>
+<summary><b>Smart Medical Chatbots using Trie-Based NLP</b></summary>
+<br>
+
 *Sep 2025*
 
 **Tools:** Python, Natural Language Processing (NLP), Trie Data Structure, Priority Queue, Algorithms
@@ -88,7 +119,12 @@ I'm pursuing an M.Tech in Computer Science Engineering and working as a Project 
 - Optimized information retrieval using Trie-based searching to reduce unnecessary keyword comparisons
 - Designed a priority-based response workflow to organize incoming health queries and support faster handling of urgent requests
 
-### 📍 WorkEase: Employment Demand-Supply Matching System
+</details>
+
+<details>
+<summary><b>WorkEase: Employment Demand-Supply Matching System</b></summary>
+<br>
+
 *May 2025*
 
 **Tools:** Python, HTML, CSS, JavaScript, Geolocation, Supabase, R* Matching Algorithms
@@ -102,7 +138,9 @@ I'm pursuing an M.Tech in Computer Science Engineering and working as a Project 
 - Focused on improving workforce utilization by reducing manual job-search efforts and simplifying employment coordination
 - Developed a structured platform workflow to support employment discovery and improve communication between job seekers and employers
 
-## 📜 Certifications
+</details>
+
+## Certifications
 
 - Introduction to Internet of Things (IoT), NPTEL
 - Blockchain and its Applications, NPTEL
@@ -111,7 +149,7 @@ I'm pursuing an M.Tech in Computer Science Engineering and working as a Project 
 - Build Your Own Static Website, NxtWave
 - Mobile Phone Usage, HMI Services
 
-## 📫 Contact
+## Contact
 
 - **Email:** chintala.tejamanikanta@gmail.com
 - **Phone:** +91 7995974342
