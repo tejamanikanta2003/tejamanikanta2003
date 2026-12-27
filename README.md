@@ -1,7 +1,7 @@
 
 <h1 align="center">Chintala Teja Manikanta</h1>
 
-<p align="center"><b>Software Engineer · AI / ML · Computer Networks</b><br>
+<p align="center"><b>Software Engineer · AI / ML ·</b><br>
   Project Trainee at Bosch Software Technologies · M.Tech CSE, Amrita Vishwa Vidyapeetham</p>
 
 <p align="center">
