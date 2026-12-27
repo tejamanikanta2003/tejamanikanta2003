@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm @tejamanikanta2003 👋
 
-<!--
-**tejamanikanta2003/tejamanikanta2003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile! Here you'll find my projects and the work I'm exploring.
 
-Here are some ideas to get you started:
+## 🚀 Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Engineer Associate / AI Engineer task responses](https://github.com/tejamanikanta2003/Task-Responses-EngineerAssociate-AI-Engineer--Unriddle-Technologies)
+
+This repository includes a discharge summary agent archive.
+
+## 🔎 Explore more
+
+Browse [all my repositories](https://github.com/tejamanikanta2003?tab=repositories) to see more of my work.
+
+Thanks for stopping by!
