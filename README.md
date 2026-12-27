@@ -1,17 +1,6 @@
 
 <h1 align="center">Hi 👋, I'm Chintala Teja Manikanta</h1>
 
-<p align="center"><b>Machine Learning × Computer Networks</b></p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/tejamanikanta2003/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:chintala.tejamanikanta@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/tejamanikanta2003?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
-</p>
-
-
-<h1 align="center">Hi 👋, I'm Chintala Teja Manikanta</h1>
-
 <p align="center"><b>M.Tech CSE Student | AI / ML Engineer | Machine Learning × Computer Networks</b></p>
 
 <p align="center">
@@ -92,12 +81,6 @@ I'm seeking an opportunity to contribute my technical expertise toward innovativ
 - Successfully delivered AI/ML projects showcased in academic forums
 - Consistently recognized for strong performance in ML, DL and Data Science coursework
 - Completed multiple ML mini-projects and experiments on Kaggle
-
-## 📫 Contact
-
-- **Email:** chintala.tejamanikanta@gmail.com
-- **Phone:** +91 7995974342
-- **LinkedIn:** [tejamanikanta2003](https://www.linkedin.com/in/tejamanikanta2003/)
 
 ## 📫 Contact
 
