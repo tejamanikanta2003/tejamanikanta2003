@@ -1,4 +1,3 @@
-
 <h1 align="center">Chintala Teja Manikanta</h1>
 
 <p align="center"><b>Software Engineer · AI / ML ·</b><br>
@@ -13,6 +12,8 @@
 ---
 
 ## About
+
+Welcome to my GitHub profile! Here you'll find my projects and the work I'm exploring.
 
 I'm pursuing an M.Tech in Computer Science Engineering and working as a Project Trainee at Bosch Software Technologies. My interests are Machine Learning, Deep Learning, LLMs and AI agents, computer networks and AI-driven security.
 
@@ -66,6 +67,10 @@ I'm pursuing an M.Tech in Computer Science Engineering and working as a Project 
 | **Network Threat Identification** | Detects and classifies suspicious network traffic | Python, ML, Deep Learning, RL |
 | **Smart Medical Chatbot** | Recognizes symptoms and prioritizes health queries | Python, NLP, Trie, Priority Queue |
 | **WorkEase** | Location-based job matching for daily-wage workers | Python, JavaScript, Supabase |
+
+### [Engineer Associate / AI Engineer task responses](https://github.com/tejamanikanta2003/Task-Responses-EngineerAssociate-AI-Engineer--Unriddle-Technologies)
+
+This repository includes a discharge summary agent archive.
 
 <details>
 <summary><b>AeroShield AI: Airport Drone Threat Detection System</b></summary>
@@ -155,3 +160,9 @@ I'm pursuing an M.Tech in Computer Science Engineering and working as a Project 
 - **Phone:** +91 7995974342
 - **LinkedIn:** [tejamanikanta2003](https://www.linkedin.com/in/tejamanikanta2003/)
 - **Portfolio:** [my-corner-of-the-world.lovable.app](https://my-corner-of-the-world.lovable.app)
+
+## 🔎 Explore more
+
+Browse [all my repositories](https://github.com/tejamanikanta2003?tab=repositories) to see more of my work.
+
+Thanks for stopping by!
